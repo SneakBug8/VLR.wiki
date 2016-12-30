@@ -17,5 +17,10 @@
 
  * `clear()` - удаление сохранения.
 
+## Плагины
 ### Музыка
- * `disablemusic
+ * `playmusic('name')` - включает `music\name.mp3`
+
+ * `disablemusic()` - выключает музыку
+
+ * `enablemusic()` - включает музыку
