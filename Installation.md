@@ -25,7 +25,9 @@
 <script type="text/javascript" src="game.js"></script>`
 
 Скопируйте себе на сайт файлы `settings.js` и `game.js`.
+
 В код страницы, в место, где хотите увидеть приложение, вставьте следующий html код:
+
 `<div class="game"><table class="trat"><tr><td><div class="image"></div></td><td><div class="text"><p class="desc" id="desc"></p></div></td></tr></table><div class="actions"><ul class="do" id="do"><li></li></ul></div></div>`
 ## Подключение плагинов
 Для подключения плагинов добавьте в `head` файла`index.html` следующий код:
