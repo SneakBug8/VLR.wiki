@@ -16,13 +16,7 @@
 ## Advanced установка (для Advanced пользователей)
 В файл, где хотите использовать движок, добавьте следующий код:
 
-`<script src="https://code.jquery.com/jquery-3.1.1.min.js"   integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8="   crossorigin="anonymous"></script>
-<script type="text/javascript" src="settings.js"></script>
-<script type="text/javascript" src="https://sneakbug8.github.io/VLR/src/cookie.js"></script>
-<script type="text/javascript" src="https://sneakbug8.github.io/VLR/src/typed.js"></script>
-<script type="text/javascript" src="https://sneakbug8.github.io/VLR/plugins/music.js"></script> 
-<script type="text/javascript" src="https://sneakbug8.github.io/VLR/src/app.js"></script>
-<script type="text/javascript" src="game.js"></script>`
+`<script src="https://code.jquery.com/jquery-3.1.1.min.js"   integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8="   crossorigin="anonymous"></script><script type="text/javascript" src="settings.js"></script><script type="text/javascript" src="https://sneakbug8.github.io/VLR/src/cookie.js"></script><script type="text/javascript" src="https://sneakbug8.github.io/VLR/src/typed.js"></script><script type="text/javascript" src="https://sneakbug8.github.io/VLR/plugins/music.js"></script><script type="text/javascript" src="https://sneakbug8.github.io/VLR/src/app.js"></script><script type="text/javascript" src="game.js"></script>`
 
 Скопируйте себе на сайт файлы `settings.js` и `game.js`.
 
