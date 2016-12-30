@@ -13,3 +13,10 @@
 ![](http://image.prntscr.com/image/198f8b7d66fc4cb484bf5f0d4e712417.png)
 
 * Создавайте!
+
+## Подключение плагинов
+Для подключения плагинов добавьте в `head` файла`index.html` следующий код:
+
+`<script type="text/javascript" src="https://sneakbug8.github.io/VLR/plugins/plugin.js"></script> `
+
+Заменив plugin на название плагина.
