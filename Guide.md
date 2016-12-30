@@ -14,3 +14,8 @@
  * `load()` - переходит к функции, записанной в `Cookie(SAVE_VAR)`
 
  * `save(smt)` - сохраняет в `Cookie(SAVE_VAR)` значение `smt`.
+
+ * `clear()` - удаление сохранения.
+
+### Музыка
+ * `disablemusic
