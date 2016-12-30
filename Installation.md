@@ -6,6 +6,8 @@
 
 * Перенесите содержимое одного из `examples` в корень репозитория.
 
+![](http://image.prntscr.com/image/86d774c1b3134184b9aad499b6a4b8ff.png)
+
 * Включите GitHub Pages в настройках репозитория
 
 ![](http://image.prntscr.com/image/198f8b7d66fc4cb484bf5f0d4e712417.png)
