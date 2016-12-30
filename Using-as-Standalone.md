@@ -5,7 +5,9 @@
 `<script type="text/javascript" src="https://sneakbug8.github.io/VLR/src/cookie.js"></script>
 <script type="text/javascript" src="https://sneakbug8.github.io/VLR/src/typed.js"></script>
 <script type="text/javascript" src="https://sneakbug8.github.io/VLR/src/app.js"></script>`
+
 В
+
 `<script type="text/javascript" src="cookie.js"></script>
 <script type="text/javascript" src="typed.js"></script>
 <script type="text/javascript" src="app.js"></script>`
