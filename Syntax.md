@@ -21,7 +21,7 @@
 
 ## Плагины
 ### Музыка (music.js)
- * `playmusic('name')` - включает `music\name.mp3`
+ * `playmusic('name'[,time])` - включает `music\name.mp3`. Дополнительно: `time` - время запуска (в секундах)
 
  * `disablemusic()` - выключает музыку
 
